@@ -15,6 +15,6 @@ for i in range(1, X + 1):
 
 
 #davaleba N5
-text = int(input("sheiyvanet raime text: "))
+text = input("sheiyvanet raime text: ")
 for i in text:
     print("i")
