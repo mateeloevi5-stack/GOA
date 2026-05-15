@@ -1,5 +1,6 @@
 #  HOMEWORK
 
+print()
 print("___D_A_S_A_W_Y_I_S_I___")
 print()
 
@@ -39,7 +40,7 @@ print(bolos_garda_yvela)
 
 print()
 print("___D_A_S_A_S_R_U_L_I___")
-
+print()
 
 
 

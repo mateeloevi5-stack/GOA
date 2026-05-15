@@ -111,16 +111,137 @@ print(" ")
 print(" ")
 
 #magaliti N3
-username = input("momxmareblis saxeli: ")
-password = input("sheiyvanet paroli: ")
-if username == "admin" and password == "12345":
-    print("avtorizacia warmatebulia")
-else:
-    print("monacemebidan erterti arasworia")
-
 
 
 print(" ")
 print(" ")
 print(" ")
-print("____D_A_S_A_S_R_U_L_I____")
+print("____D_A_S_A_S_R_U_L_I____")\
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

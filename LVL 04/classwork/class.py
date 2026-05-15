@@ -9,6 +9,6 @@
 
 
 
-bill = int(input("Sheiyvanet Safasuri: "))
-tip = bill * 0.2
-print(tip)
+# bill = int(input("Sheiyvanet Safasuri: "))
+# tip = bill * 0.2
+# print(tip)

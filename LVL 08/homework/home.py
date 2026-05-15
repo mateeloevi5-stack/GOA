@@ -60,7 +60,7 @@ kamateli1 = 0
 kamateli2 = -1
 
 print("viwyebt kamatlebis gagorebas...")
-while kamateli1 != kamateli2:9
+while kamateli1 != kamateli2:
     kamateli1 = random.randint(1, 6)
     kamateli2 = random.randint(1, 6)
 

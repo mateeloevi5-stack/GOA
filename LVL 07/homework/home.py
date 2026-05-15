@@ -9,7 +9,7 @@ uaryofiti = 0
 print("gtxovt sheiyvanet 5 ricxvi")
 print()
 for i in range(5):
-    number = float(input(f"sheiyvanet {i + 1} ricxvi: "))
+    number = int(input(f"sheiyvanet {i + 1} ricxvi: "))
     if number > 0:
         dadebiti += 1
     elif number < 0:
@@ -114,58 +114,3 @@ for i in range(2, 6):
     if ricxvi > max_ricxvi:
         max_ricxvi = ricxvi
 print(f"yvelaze didi ricxvia: {max_ricxvi}")
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

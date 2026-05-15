@@ -30,99 +30,17 @@
 #     print("sagool shen , shen 100 welze meti icocxle")
 
 
-
-num = 8 
-
-if num % 2 == 0:
-    print("even")
-else:
-    print("odd")
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+# num = 8
+
+# if num % 2 == 0:
+#     print("even")
+# else:
+#     print("odd")
+
+
+# for i in range (1, 15):
+#     if i % 2 == 0:
+#         print(i, "is even")
+#     else:
+#         print(i "is odd")
 

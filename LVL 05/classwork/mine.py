@@ -6,7 +6,6 @@
 #     print(i + 1)
 
 
-
 # for i in range(100):
 #     print(i)
 
@@ -16,7 +15,6 @@
 
 # for i in range(5, 15, 2):
 #     print(i)
-
 
 
 # animal = "girrafe and crocodile"

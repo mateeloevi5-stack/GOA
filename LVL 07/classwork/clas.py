@@ -23,6 +23,10 @@ while count <= 10:
 
 
 
+print()
+print()
+
+
 
 num = 2
 
