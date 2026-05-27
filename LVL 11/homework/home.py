@@ -7,6 +7,7 @@ print()
 # DAVALEBA N1
 print("DAVALEBA N1")
 print()
+
 list = [12, 7, 19, 24, 33, 40, 55]
 even = []
 for number in list:
@@ -22,6 +23,7 @@ print()
 # DAVALEBA N2
 print("DAVALEBA N2")
 print()
+
 brands = ["lacoste", "puma", "nike" , "adidas", "polo"]
 if 'nike' in brands:
     position = brands.index('nike')
@@ -39,6 +41,7 @@ print()
 # DAVALEBA N3
 print("DAVALEBA N3")
 print()
+
 names = ['Giorgi', 'Anano', 'Nino', 'Luka', 'Anano', 'Mariam']
 while names.count('Anano') > 1:
     names.remove('Anano')
@@ -52,6 +55,7 @@ print()
 # DAVALEBA N4
 print("DAVALEBA N4")
 print()
+
 numbers = [10, 20, 30, 40, 50]
 total_sum = 0
 while len(numbers) > 2:
@@ -68,6 +72,7 @@ print()
 # DAVALEBA N5
 print("DAVALEBA N5")
 print()
+
 class_a_grades = [85, 92, 78, 64]
 class_b_grades = [99, 81, 73, 90]
 class_a_grades.extend(class_b_grades)
@@ -83,6 +88,7 @@ print()
 # DAVALEBA N6
 print("DAVALEBA N6")
 print()
+
 elements = ['A', 'B', 'C', 'D']
 original_length = len(elements)
 for i in range(original_length):
@@ -98,6 +104,7 @@ print()
 # DAVALEBA N7
 print("DAVALEBA N7")
 print()
+
 current_orders = [101, 102, 103]
 archive_orders = current_orders.copy()
 if len(archive_orders) > 0:
@@ -116,6 +123,7 @@ print()
 # DAVALEBA N8
 print("DAVALEBA N8")
 print()
+
 word_list = ['r', 'a', 'd', 'a', 'r']
 reversed_list = word_list.copy()
 reversed_list.reverse()
@@ -131,6 +139,7 @@ print()
 # DAVALEBA N9
 print("DAVALEBA N9")
 print()
+
 numbers = [5, 15, 25]
 while len(numbers) < 7:
     next_number = numbers[-1] + 10
@@ -145,6 +154,7 @@ print()
 # DAVALEBA N10
 print("DAVALEBA N10")
 print()
+
 fruits = ["apple", "banana", "cherry", "kiwi", "mango", "lemon"]
 for fruit in fruits.copy():
     if 'a' in fruit:
