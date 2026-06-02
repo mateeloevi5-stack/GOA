@@ -110,3 +110,12 @@ print(shedegi2)
 
 
 print()
+
+
+def asaki(dabadebis_weli):
+    mimdinare_weli = 2026
+    asaki = mimdinare_weli - dabadebis_weli
+    return asaki
+
+chemi_asaki = asaki(1998)
+print(f"adamianis asakia: {chemi_asaki} wlis")
