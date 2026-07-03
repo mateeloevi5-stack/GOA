@@ -1,0 +1,13 @@
+.product-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.product-list li {
+    background-color: #f0f0f0;
+    border: 2px solid #333;
+    padding: 10px;
+    margin-bottom: 5px;
+    width: 200px;
+    border-radius: 5px;
+}

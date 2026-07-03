@@ -1,0 +1,46 @@
+body { 
+    font-family: 'Segoe UI', sans-serif; 
+    padding: 40px; 
+    background-color: #f4f6f8;
+}
+
+h2 { 
+    text-align: center; color: #333;
+}
+
+.domain-table {
+    width: 100%;
+    background-color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border-radius: 15px;
+}
+
+.domain-table thead {
+    background-color: #6200ea;
+    color: #ffffff;
+}
+
+.domain-table th, .domain-table td {
+    padding: 18px;
+    text-align: center;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.domain-table tbody tr:hover {
+    background-color: #f1eaff;
+    border-radius: 15px;
+}
+
+.btn-signup {
+    background-color: #6200ea;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+.btn-signup:hover {
+    background-color: #4500b5;
+    transform: scale(1.05);
+}

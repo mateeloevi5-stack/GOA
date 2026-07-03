@@ -1,0 +1,32 @@
+form {
+    background-color: lightblue;
+    padding: 20px;
+    width: 300px;
+    border-radius: 8px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+input:hover {
+    background-color: blue;
+    color: white; 
+}
+
+form:hover label {
+    color: red;
+    font-size: 18px;
+}
+
+input:active {
+    text-shadow: 2px 2px 4px #000000;
+}

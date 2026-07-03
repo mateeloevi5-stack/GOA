@@ -1,0 +1,8 @@
+.custom-list {
+    list-style-type: lower-latin;
+}
+
+.custom-list li {
+    margin-bottom: 10px;
+    font-family: Arial, sans-serif;
+}

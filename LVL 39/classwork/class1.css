@@ -1,0 +1,15 @@
+body{
+    background-color: black;
+}
+
+div{
+    width: 200px;
+    height: 200px;
+    background-color: green;
+}
+
+@media(max-width:500px){
+    body{
+        background-color: green;
+    }
+}

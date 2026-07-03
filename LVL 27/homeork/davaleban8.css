@@ -1,0 +1,65 @@
+body {
+    background-color: #430e22bf;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+    color: white;
+    margin: 0;
+}
+
+.registration-container {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 40px;
+    border-radius: 20px;
+    width: 400px;
+}
+
+h2 { 
+    margin: 0; 
+}
+
+p { 
+    color: #ccc; 
+    margin-bottom: 20px; 
+}
+
+label { display: block; margin: 15px 0 5px; font-size: 14px; }
+
+input, select {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid white;
+    color: white;
+    padding: 8px 0;
+    outline: none;
+}
+
+.name-group { 
+    display: flex; 
+    gap: 10px; 
+}
+
+.name-group .field { 
+    flex: 1; 
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 30px;
+    background: #d62d6f;
+    border: none;
+    border-radius: 25px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover { 
+    background: #b0245a; 
+}

@@ -1,0 +1,11 @@
+.movie-list {
+    list-style-type: upper-roman;
+    padding-left: 40px;
+}
+
+.movie-list li {
+    margin-bottom: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1.2rem;
+    color: #333;
+}

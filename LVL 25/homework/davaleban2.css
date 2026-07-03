@@ -1,0 +1,14 @@
+/* ლინკი, რომელიც ჯერ არ გვაქვს ნანახი */
+a:link { color: blue; }
+
+/* უკვე ნანახი ლინკი */
+a:visited { color: purple; }
+
+/* მაუსის მიტანისას ფერი იცვლება წითლად */
+a:hover { color: red; }
+
+/* დაჭერის მომენტში ფერი ხდება მწვანე */
+a:active { color: green; }
+
+/* ინპუტში წერისას ჩარჩო იცვლის ფერს */
+input:focus { border: 2px solid orange; }
