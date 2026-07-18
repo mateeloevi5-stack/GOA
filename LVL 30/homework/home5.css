@@ -1,0 +1,37 @@
+/* 
+   FLEX-DIRECTION
+   განსაზღვრავს მთავარ ღერძს, რომელზეც ელემენტები ლაგდებიან. 
+   - row: ჰორიზონტალური განლაგება.
+   - column: ვერტიკალური განლაგება.
+   - row-reverse / column-reverse: მიმართულების შებრუნება.
+*/
+
+.container {
+    display: flex;
+    border: 2px solid black;
+    margin-bottom: 20px;
+    padding: 10px;
+    gap: 10px;
+}
+
+.container div {
+    background-color: lightblue;
+    padding: 10px;
+    border: 1px solid blue;
+}
+
+.row { 
+    flex-direction: row; 
+}
+
+.column { 
+    flex-direction: column; 
+}
+
+.row-reverse { 
+    flex-direction: row-reverse; 
+}
+
+.column-reverse { 
+    flex-direction: column-reverse; 
+}

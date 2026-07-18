@@ -1,0 +1,22 @@
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: left;
+    align-items:center;
+    background-color: aliceblue;
+}
+
+.SS{
+    width: 200px;
+    height: 200px;
+    background-color:blue ;
+    transition: 3s;
+    transition-delay: 1s;
+    transition-timing-function: linear;
+}
+
+.SS:hover{
+    background-color:red;
+    border-radius: 100%;
+
+}

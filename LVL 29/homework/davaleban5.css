@@ -1,0 +1,15 @@
+ .X {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    height: 200px;
+    border: 2px solid black;
+    gap: 10px;
+}
+
+.container p {
+    display: inline-block;
+    padding: 10px;
+    border: 2px solid blue;
+    border-radius: 5px;
+}
