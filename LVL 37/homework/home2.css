@@ -1,0 +1,11 @@
+.box {
+    width: 150px;
+    height: 150px;
+    background-color: red;
+    transition: transform 3s ease, background-color 3s ease;
+}
+
+.box:hover {
+    transform: translateX(-100px);
+    background-color: purple;
+}

@@ -1,0 +1,19 @@
+body {
+    height: 100vh;
+    display: grid;
+    place-items: center;
+    background: #1a1a1a;
+    margin: 0;
+}
+
+.box {
+    width: 150px;
+    height: 150px;
+    background-color: #3498db;
+    cursor: pointer;
+    transition: transform 0.4s ease;
+}
+
+.box:active {
+    transform: rotate(-190deg) scale(2);
+}
