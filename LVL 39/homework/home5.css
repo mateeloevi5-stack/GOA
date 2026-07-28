@@ -1,0 +1,25 @@
+.container {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    padding: 20px;
+}
+
+.box {
+    width: 200px;
+    height: 200px;
+}
+
+.red {
+    background-color: red;
+}
+
+.yellow {
+    background-color: yellow;
+}
+
+@media (max-width: 600px) {
+    .container {
+        flex-direction: column;
+    }
+}
