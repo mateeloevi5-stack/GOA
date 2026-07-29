@@ -1,0 +1,44 @@
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #121212;
+        }
+
+        .loader {
+            display: flex;
+            gap: 20px;
+        }
+
+        .circle {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            animation: bounce 0.8s infinite alternate ease-in-out;
+        }
+
+        .red {
+            background-color: #e63946;
+            animation-delay: 0s;
+        }
+
+        .cyan {
+            background-color: #00b4d8;
+            animation-delay: 0.2s;
+        }
+
+        .yellow {
+            background-color: #ffb703;
+            animation-delay: 0.4s;
+        }
+
+        @keyframes bounce {
+            0% {
+                transform: translateY(0);
+            }
+            100% {
+                transform: translateY(-30px);
+            }
+        }

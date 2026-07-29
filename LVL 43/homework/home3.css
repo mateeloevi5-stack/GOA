@@ -1,0 +1,12 @@
+.square {
+    width: 100px;
+    height: 100px;
+    background-color: #3498db;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.3s ease;
+}
+
+.square:active {
+    transform: translateX(50px);
+}

@@ -6,7 +6,6 @@ long = []
 
 for word in words:
     word_length = len(word)
-    
     if word_length > 4:
         long.append(word)
 
