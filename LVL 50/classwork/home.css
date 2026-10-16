@@ -1,0 +1,72 @@
+body{
+    background-color:#000080;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    margin:0;
+}
+
+.card{
+    background-color:#14253d;
+    border-radius:15px;
+    padding:20px;
+    width:300px;
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+.title{
+    color:#fff;
+    border-radius:10px;
+}
+
+.description{
+    color:#8bacd4;
+    font-size:14px;
+    line-height:1.4;
+    margin-bottom:15px;
+}
+
+.info{
+    display:flex;
+    justify-content:space-between;
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+.price{
+    color:#00fff8;
+    font-weight:bold;
+    margin: 0;
+}
+
+.time{
+    color:#8bacd9;
+    margin: 0;
+}
+
+.line{
+    border: none;
+    border-top: 1px solid #2e3d4f;
+    margin-bottom: 15px;
+}
+
+.aurthor{
+    display:flex;
+    align-items:center;
+    color: #8bacd9;
+    font-size: 14px;
+}
+
+.avatar{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid #f7f7f8;
+    margin-right: 10px;
+}
+
